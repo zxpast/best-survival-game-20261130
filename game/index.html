@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Vale — a 7-night survival game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #101a14; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { width: min(100vw, 177.78vh); height: min(100vh, 56.25vw); display: block;
+    background: #1d2b1f; image-rendering: auto; cursor: crosshair; }
+  #hint { position: fixed; left: 10px; bottom: 8px; color: #cfe3c8; opacity: .55;
+    font: 12px/1.4 system-ui, sans-serif; pointer-events: none; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="hint">Emberfall Vale — WASD move, click gather / attack, 1-4 craft, Q eat berry, M mute, P pause</div>
+<script type="module" src="./src/boot.js"></script>
+</body>
+</html>
